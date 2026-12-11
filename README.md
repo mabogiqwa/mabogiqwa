@@ -17,7 +17,7 @@ I'm building **[Ikhaka Learn](https://ikhaka.com)**, a study platform that gives
 - **[SMS preprocessing library](link)**: a C++ pipeline that loads, cleans and tokenises SMS data for RNN training.
 
 ### 🛠 Tech
-C · C++ · Python · PyTorch · JavaScript · Cloudflare Workers
+C · C++ · Python · PyTorch · TensorFlow · JavaScript · HTML/CSS · Git · Cloudflare Workers
 
 ### 📫 Reach me
 [LinkedIn](https://linkedin.com/in/mabo-giqwa-7880522b5) · mabogiqwa1@gmail.com
