@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Mabo Giqwa 👋
 
-<!--
-**mabogiqwa/mabogiqwa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Solo founder of **Ikhaka AI** and final-year BSc Mathematics & Computer Science student at UNISA.
 
-Here are some ideas to get you started:
+I'm building **[Ikhaka Learn](https://ikhaka.com)**, a study platform that gives UNISA students everything they need for a module in one place. I'm also working on privacy-preserving approaches to LLMs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured
+- **[Ikhaka Learn](https://ikhaka.com)**: course apps across Computing, Law, Commerce and Humanities modules, with video, text and audio content and XP-based gamification. Built with HTML/CSS/JS and Cloudflare Workers, using Claude Code.
+- **[PII Redaction API](link)**: detects and redacts personal information from text before it reaches an LLM.
+- **[C Compiler](link)**: a compiler for a subset of C, written from scratch.
+- **[Transformer from scratch](link)**: my own implementation of the transformer architecture.
+
+### 🔬 Other projects
+- **[Aerial object detection](link)**: a YOLOv8 model that detects planes, cars, ships and harbours in satellite imagery.
+- **[Gauteng shortest path](link)**: a C++ graph that finds the shortest route between any 2 of 103 Gauteng locations.
+- **[Numerical methods library](link)**: C++ implementations of Gauss-Seidel, Jacobi and the power and inverse power methods, plus matrix utilities.
+- **[SMS preprocessing library](link)**: a C++ pipeline that loads, cleans and tokenises SMS data for RNN training.
+
+### 🛠 Tech
+C · C++ · Python · PyTorch · JavaScript · Cloudflare Workers
+
+### 📫 Reach me
+[LinkedIn](https://linkedin.com/in/mabo-giqwa-7880522b5) · mabogiqwa1@gmail.com
