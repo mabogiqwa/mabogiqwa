@@ -12,8 +12,8 @@ I'm building **[Ikhaka Learn](https://learn.ikhaka.com)**, a study platform that
 
 ### 🔬 Other projects
 - **[Aerial object detection](https://huggingface.co/spaces/mabogee03/aerial-image)**: a YOLOv8 model that detects planes, cars, ships and harbours in satellite imagery.
-- **[Gauteng shortest path](link)**: a C++ graph that finds the shortest route between any 2 of 103 Gauteng locations.
-- **[Numerical methods library](link)**: C++ implementations of Gauss-Seidel, Jacobi and the power and inverse power methods, plus matrix utilities.
+- **[Gauteng shortest path](https://github.com/mabogiqwa/gauteng-undirected-graph)**: a C++ graph that finds the shortest route between any 2 of 103 Gauteng locations.
+- **[Numerical methods library](https://github.com/mabogiqwa/malik-exercises/blob/main/matrix-iterative%20methods.cpp)**: C++ implementations of Gauss-Seidel, Jacobi and the power and inverse power methods, plus matrix utilities.
 - **[SMS preprocessing library](link)**: a C++ pipeline that loads, cleans and tokenises SMS data for RNN training.
 
 ### 🛠 Tech
