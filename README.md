@@ -2,16 +2,16 @@
 
 Solo founder of **Ikhaka AI** and final-year BSc Mathematics & Computer Science student at UNISA.
 
-I'm building **[Ikhaka Learn](https://ikhaka.com)**, a study platform that gives UNISA students everything they need for a module in one place. I'm also working on privacy-preserving approaches to LLMs.
+I'm building **[Ikhaka Learn](https://learn.ikhaka.com)**, a study platform that gives UNISA students everything they need for a module in one place. I'm also working on privacy-preserving approaches to LLMs.
 
 ### 🚀 Featured
-- **[Ikhaka Learn](https://ikhaka.com)**: course apps across Computing, Law, Commerce and Humanities modules, with video, text and audio content and XP-based gamification. Built with HTML/CSS/JS and Cloudflare Workers, using Claude Code.
-- **[PII Redaction API](link)**: detects and redacts personal information from text before it reaches an LLM.
+- **[Ikhaka Learn](https://learn.ikhaka.com)**: course apps across Computing, Law, Commerce and Humanities modules, with video, text and audio content and XP-based gamification. Built with HTML/CSS/JS and Cloudflare Workers, using Claude Code.
+- **[PII Redaction API](https://chat.ikhaka.com)**: detects and redacts personal information from text before it reaches an LLM.
 - **[C Compiler](link)**: a compiler for a subset of C, written from scratch.
 - **[Transformer from scratch](link)**: my own implementation of the transformer architecture.
 
 ### 🔬 Other projects
-- **[Aerial object detection](link)**: a YOLOv8 model that detects planes, cars, ships and harbours in satellite imagery.
+- **[Aerial object detection]([link](https://huggingface.co/spaces/mabogee03/aerial-image)**: a YOLOv8 model that detects planes, cars, ships and harbours in satellite imagery.
 - **[Gauteng shortest path](link)**: a C++ graph that finds the shortest route between any 2 of 103 Gauteng locations.
 - **[Numerical methods library](link)**: C++ implementations of Gauss-Seidel, Jacobi and the power and inverse power methods, plus matrix utilities.
 - **[SMS preprocessing library](link)**: a C++ pipeline that loads, cleans and tokenises SMS data for RNN training.
