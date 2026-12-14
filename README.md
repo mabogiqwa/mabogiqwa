@@ -15,7 +15,6 @@ I'm building **[Ikhaka Learn](https://learn.ikhaka.com)**, a study platform that
 - **[Gauteng shortest path](https://github.com/mabogiqwa/gauteng-undirected-graph)**: a C++ graph that finds the shortest route between any 2 of 103 Gauteng locations.
 - **[Numerical methods library](https://github.com/mabogiqwa/malik-exercises/blob/main/matrix-iterative%20methods.cpp)**: C++ implementations of Gauss-Seidel, Jacobi and the power and inverse power methods, plus matrix utilities.
 - **[Polynomial methods library](https://github.com/mabogiqwa/malik-exercises/blob/main/polynomial_class.cpp)**: a C++ program that parses a polynomial typed in as text into a linked list, then evaluates and differentiates it, adds two polynomials, and approximates roots and integrals with the bisection method and Simpson's rule.
-- **[SMS preprocessing library](link)**: a C++ pipeline that loads, cleans and tokenises SMS data for RNN training.
 
 ### 🛠 Tech
 C · C++ · Python · PyTorch · TensorFlow · JavaScript · HTML/CSS · Git · Cloudflare Workers
