@@ -8,7 +8,7 @@ I'm building **[Ikhaka Learn](https://learn.ikhaka.com)**, a study platform that
 - **[Ikhaka Learn](https://learn.ikhaka.com)**: course apps across Computing, Law, Commerce and Humanities modules, with video, text and audio content and XP-based gamification. Built with HTML/CSS/JS and Cloudflare Workers, using Claude Code.
 - **[PII Redaction API](https://chat.ikhaka.com)**: detects and redacts personal information from text before it reaches an LLM.
 - **[C Compiler](link)**: a compiler for a subset of C, written from scratch.
-- **[Transformer from scratch](link)**: my own implementation of the transformer architecture.
+- **[Transformer from scratch](https://github.com/mabogiqwa/transformer-llm-architecture)**: my own implementation of the transformer architecture.
 
 ### 🔬 Other projects
 - **[Aerial object detection](https://huggingface.co/spaces/mabogee03/aerial-image)**: a YOLOv8 model that detects planes, cars, ships and harbours in satellite imagery.
